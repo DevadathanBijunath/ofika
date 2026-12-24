@@ -95,7 +95,8 @@ server and are used only to fix bugs.
   View → App lock. Ofika never sees your fingerprint; the phone just says whether it matched.
 - **All files access** (asked for only when you open Home → Files, and only if you tap Allow): so Files can list the
   PDF, Word, Excel, PowerPoint and text files on your phone in one place, and open and save them where they are.
-  Ofika only reads files to list and open them; nothing is uploaded, and it doesn't look at your photos, music or
+  Ofika reads files to list them, to draw a small picture of their first page on your phone, and to open them, and
+  changes a file only when you save to it; Files uploads nothing, and it doesn't look at your photos, music or
   other apps' data. Without it, everything else works, and you can still open any file through the system's picker.
   You can turn it off at any time in Android's Settings → Apps → Ofika → Permissions.
 
