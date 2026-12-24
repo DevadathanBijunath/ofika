@@ -9,7 +9,7 @@ title: Ofika privacy policy
 **Your documents are yours.** There's no Ofika account, and Ofika itself doesn't track you or record how you use it.
 On Android, a few parts made by Google send Google technical details about how they run (see "Google's parts" below).
 Ofika has one small server, used only for documents you choose to share by link, which it can't read, and for crash
-reports you choose to send (see below).
+reports and reports about AI text you choose to send (see below).
 Signing in with Google is optional (see below). Your documents are stored on your device, in Ofika's own folder, and stay there
 unless you send them somewhere yourself.
 
@@ -46,7 +46,7 @@ unless you send them somewhere yourself.
   service (api.languagetool.org), which sends back grammar and style suggestions. Nothing else about you is sent.
   Turn it off for anything you wouldn't share with an online checker.
 - **AI writing** (Review → AI writing). On Android phones with a built-in AI it runs on the phone, by Gemini Nano
-  through Google's ML Kit: the text isn't sent anywhere. The phone may download the AI model once, from Google. On a
+  through Google's ML Kit: the text isn't sent anywhere, unless you report it (see below). The phone may download the AI model once, from Google. On a
   computer it uses Ollama, if you've installed it, at its local address (127.0.0.1): the text stays on the computer.
 - **Thesaurus** (Review → Thesaurus, only when you open it). Similar words come first from WordNet, bundled with the
   app (nothing is sent for those). The word you look up is also sent to Datamuse
@@ -87,10 +87,17 @@ system (for example "Android 15, Pixel 8"); never any document text, names or ot
 exactly what it says before choosing, copy it instead, or choose not to send it. Sent reports go to Ofika's
 server and are used only to fix bugs.
 
+## Reports about AI text (only if you choose to send one)
+
+If AI writing gives you something offensive or wrong, you can tap "Report this text" under it. The report has the text
+the AI wrote (which may include words from your document), the reason you pick, the tool you used, the app version and
+the kind of device. It doesn't include what you typed or the rest of your document. You can see exactly what it says
+before you send it. Sent reports go to Ofika's server and are used only to make AI writing safer and better.
+
 ## Permissions (Android)
 
 - **Internet, Wi-Fi state and Wi-Fi multicast:** for sharing documents (by link, or with devices nearby),
-  signing in with Google, sending a crash report you chose to send, and downloading a font you choose; nothing else.
+  signing in with Google, sending a report you chose to send, and downloading a font you choose; nothing else.
 - **Use biometric:** only to unlock Ofika with the fingerprint or face the phone already knows, when you turn on
   View → App lock. Ofika never sees your fingerprint; the phone just says whether it matched.
 - **All files access** (asked for only when you open Home → Files, and only if you tap Allow): so Files can list the
@@ -106,7 +113,7 @@ Ofika isn't made for children under 13, and doesn't knowingly collect personal i
 
 ## Changes and contact
 
-If this ever changes, this page will say so before the app does. Questions, or to ask for a crash report you
+If this ever changes, this page will say so before the app does. Questions, or to ask for a report you
 sent to be deleted: open an issue at
 [github.com/DevadathanBijunath/ofika/issues](https://github.com/DevadathanBijunath/ofika/issues). Issues are public,
 so please don't put anything private in one.
