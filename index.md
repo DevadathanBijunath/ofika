@@ -4,7 +4,7 @@ title: Ofika privacy policy
 
 # Privacy policy
 
-*Last changed: 24 December 2026. Applies to Ofika for Android and desktop.*
+*Last changed: 27 December 2026. Applies to Ofika for Android and desktop.*
 
 **Your documents are yours.** There's no Ofika account, and Ofika itself doesn't track you or record how you use it.
 On Android, a few parts made by Google send Google technical details about how they run (see "Google's parts" below).
@@ -21,7 +21,7 @@ unless you send them somewhere yourself.
   File → Save to file.
 - **Sync folder** (off unless you choose a folder). Ofika writes your documents into the folder you pick;
   if that's a Dropbox, Google Drive or OneDrive folder, that app uploads them under its own privacy policy.
-- **Sign in with Google** (off unless you sign in). Your documents are copied to a *Ofika* folder in your own
+- **Sign in with Google** (off unless you sign in). Your documents, presentations and spreadsheets are copied to an *Ofika* folder in your own
   Google Drive, and from there to your other devices signed in to the same account. Ofika asks Google for access
   only to the files it makes itself (not the rest of your Drive) and for your name and email address, which are kept
   on your device to show who is signed in. Everything goes directly between your device and Google, under Google's
@@ -38,7 +38,9 @@ unless you send them somewhere yourself.
   name you give and where your cursor is while you're both in it. **Stop sharing** deletes the server copy;
   everyone keeps the copy on their own device.
 - **Edit together nearby** (off unless you start or join). The document and your changes go directly to the
-  people on your Wi-Fi, encrypted with a key made from the 6-digit code; nothing goes through Ofika's server.
+  people on your Wi-Fi, encrypted with a key made from the 6-digit code; nothing goes through Ofika's server. So
+  that others can find it, the document's title and the name you gave are shown to devices on the same Wi-Fi
+  while you share. The QR code holds this device's address on that Wi-Fi, the code and the title.
 - **Dictation** uses your system's speech recognition (on Android, usually Google's speech service), which may
   send your voice to that provider under its policy. Ofika gets only the text back.
 - **LanguageTool** (Review → Grammar → "Deeper check with LanguageTool", off until you turn it on). When on, the
@@ -55,8 +57,8 @@ unless you send them somewhere yourself.
 - **Translate** (Review → Translate, only when you press translate). The words being translated are sent to
   MyMemory (api.mymemory.translated.net), which sends the translation back; nothing else about you. Don't
   translate anything you wouldn't share with a translation service.
-- **Text from photo** (Insert → Text from photo, Android). The picture is read on your phone by Google's on-device
-  text recognition (part of Google Play services, which downloads it); the picture isn't uploaded.
+- **Text from photo and Make a scan searchable** (Android). The picture or page is read on your phone by Google's
+  on-device text recognition (part of Google Play services, which downloads it); it isn't uploaded.
 - **Fonts** (only when you download one). Choosing a font that isn't on your device downloads it: from Google
   Fonts (fonts.googleapis.com and fonts.gstatic.com) for the 1,961 families listed in the app, or from the link you
   give (for example GitHub). Only the font's name is asked for; nothing about you or your documents is sent.
