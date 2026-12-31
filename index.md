@@ -4,7 +4,7 @@ title: Ofika privacy policy
 
 # Privacy policy
 
-*Last changed: 27 December 2026. Applies to Ofika for Android and desktop.*
+*Last changed: 1 January 2027. Applies to Ofika for Android and desktop.*
 
 **Your documents are yours.** There's no Ofika account, and Ofika itself doesn't track you or record how you use it.
 On Android, a few parts made by Google send Google technical details about how they run (see "Google's parts" below).
@@ -100,6 +100,9 @@ before you send it. Sent reports go to Ofika's server and are used only to make 
 
 - **Internet, Wi-Fi state and Wi-Fi multicast:** for sharing documents (by link, or with devices nearby),
   signing in with Google, sending a report you chose to send, and downloading a font you choose; nothing else.
+- **Camera** (asked for the first time you tap Scan): only while the scanning screen is open, to show the page, find its
+  edges and take the picture. That all happens on your phone, and the pictures stay there unless you save or send them
+  somewhere yourself. Say no and everything else works; Scan then uses Google's scanner, which needs no permission from Ofika.
 - **Use biometric:** only to unlock Ofika with the fingerprint or face the phone already knows, when you turn on
   View → App lock. Ofika never sees your fingerprint; the phone just says whether it matched.
 - **All files access** (asked for only when you open Home → Files, and only if you tap Allow): so Files can list the
